@@ -1,0 +1,16 @@
+.{
+    .name = .danmark_personnummer,
+    .version = "0.1.0",
+    .fingerprint = 0x5914f89d395eb9ba, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
