@@ -1,0 +1,39 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "danmark-personnummer"
+crate = "danmark-personnummer"
+owner_team = "publicprojects-io/danmark-personnummer-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["010180-1234", "ok"],
+    ["010105-4234", "ok"],
+    ["010160-4234", "ok"],
+    ["010105-5234", "ok"],
+    ["010160-5234", "ok"],
+    ["290200-5234", "ok"],
+    ["290259-5234", "date"],
+    ["310280-1234", "date"],
+    ["011380-1234", "date"],
+    ["010180-123", "length"],
+    ["010180-123x", "characters"],
+]
+
+[country]
+name = "Danmark"
+name_en = "Denmark"
+iso = "DK"
+
+[identifier]
+name = "Personnummer (CPR-nummer)"
+name_en = "Personal Identification Number (CPR)"
+reference_title = "Personal identification number (Denmark)"
+reference_url = "https://en.wikipedia.org/wiki/Personal_identification_number_(Denmark)"
+description = "Ten-digit code in the form DDMMYY-SSSC: the first six digits encode the date of birth, the next three are a serial number whose final digit encodes sex (odd for men, even for women), and the last is a Modulus-11 check digit (no longer mandatory for validation of new CPR numbers)."
+where_found = "Danish health insurance card (sundhedskort), national ID, driving licence, passport, and most official correspondence."
+format = "10 digits in the format DDMMYYXXXX where the first 6 are the date of birth (DDMMYY)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateDanmarkPersonnummer"

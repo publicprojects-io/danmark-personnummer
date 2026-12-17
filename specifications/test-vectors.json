@@ -1,0 +1,187 @@
+{
+  "identifier": "danmark-personnummer",
+  "crate": "danmark-personnummer",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "010180-1234",
+      "expected": "Ok",
+      "compact": "0101801234"
+    },
+    {
+      "id": "TV-2",
+      "input": "010105-4234",
+      "expected": "Ok",
+      "compact": "0101054234"
+    },
+    {
+      "id": "TV-3",
+      "input": "010160-4234",
+      "expected": "Ok",
+      "compact": "0101604234"
+    },
+    {
+      "id": "TV-4",
+      "input": "010105-5234",
+      "expected": "Ok",
+      "compact": "0101055234"
+    },
+    {
+      "id": "TV-5",
+      "input": "010160-5234",
+      "expected": "Ok",
+      "compact": "0101605234"
+    },
+    {
+      "id": "TV-6",
+      "input": "290200-5234",
+      "expected": "Ok",
+      "compact": "2902005234"
+    },
+    {
+      "id": "TV-7",
+      "input": "290259-5234",
+      "expected": "Date",
+      "compact": "2902595234"
+    },
+    {
+      "id": "TV-8",
+      "input": "310280-1234",
+      "expected": "Date",
+      "compact": "3102801234"
+    },
+    {
+      "id": "TV-9",
+      "input": "011380-1234",
+      "expected": "Date",
+      "compact": "0113801234"
+    },
+    {
+      "id": "TV-10",
+      "input": "010180-123",
+      "expected": "Length",
+      "compact": "010180123"
+    },
+    {
+      "id": "TV-11",
+      "input": "010180-123x",
+      "expected": "Characters",
+      "compact": "010180123x"
+    },
+    {
+      "id": "TV-12",
+      "input": "290200-4000",
+      "expected": "Ok",
+      "compact": "2902004000"
+    },
+    {
+      "id": "TV-13",
+      "input": "290200-0000",
+      "expected": "Date",
+      "compact": "2902000000"
+    },
+    {
+      "id": "TV-14",
+      "input": "290258-5000",
+      "expected": "Date",
+      "compact": "2902585000"
+    },
+    {
+      "id": "TV-15",
+      "input": "290240-9000",
+      "expected": "Ok",
+      "compact": "2902409000"
+    },
+    {
+      "id": "TV-16",
+      "input": "§10180-1234",
+      "expected": "Characters",
+      "compact": "§101801234"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "010180-1234",
+      "compact": "0101801234"
+    },
+    {
+      "id": "CV-2",
+      "input": "010105-4234",
+      "compact": "0101054234"
+    },
+    {
+      "id": "CV-3",
+      "input": "010160-4234",
+      "compact": "0101604234"
+    },
+    {
+      "id": "CV-4",
+      "input": "010105-5234",
+      "compact": "0101055234"
+    },
+    {
+      "id": "CV-5",
+      "input": "010160-5234",
+      "compact": "0101605234"
+    },
+    {
+      "id": "CV-6",
+      "input": "290200-5234",
+      "compact": "2902005234"
+    },
+    {
+      "id": "CV-7",
+      "input": "290259-5234",
+      "compact": "2902595234"
+    },
+    {
+      "id": "CV-8",
+      "input": "310280-1234",
+      "compact": "3102801234"
+    },
+    {
+      "id": "CV-9",
+      "input": "011380-1234",
+      "compact": "0113801234"
+    },
+    {
+      "id": "CV-10",
+      "input": "010180-123",
+      "compact": "010180123"
+    },
+    {
+      "id": "CV-11",
+      "input": "010180-123x",
+      "compact": "010180123x"
+    },
+    {
+      "id": "CV-12",
+      "input": "290200-4000",
+      "compact": "2902004000"
+    },
+    {
+      "id": "CV-13",
+      "input": "290200-0000",
+      "compact": "2902000000"
+    },
+    {
+      "id": "CV-14",
+      "input": "290258-5000",
+      "compact": "2902585000"
+    },
+    {
+      "id": "CV-15",
+      "input": "290240-9000",
+      "compact": "2902409000"
+    }
+  ]
+}

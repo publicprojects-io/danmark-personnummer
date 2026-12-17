@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/danmark-personnummer-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/danmark-personnummer-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/danmark-personnummer-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Personal identification number (Denmark)](https://en.wikipedia.org/wiki/Personal_identification_number_(Denmark))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`danmark-personnummer-c`](danmark-personnummer-c/) | [README](danmark-personnummer-c/README.md) | [spec](danmark-personnummer-c/spec/index.md) |
-| C++ | [`danmark-personnummer-cpp`](danmark-personnummer-cpp/) | [README](danmark-personnummer-cpp/README.md) | [spec](danmark-personnummer-cpp/spec/index.md) |
-| C# | [`danmark-personnummer-csharp`](danmark-personnummer-csharp/) | [README](danmark-personnummer-csharp/README.md) | [spec](danmark-personnummer-csharp/spec/index.md) |
-| Elixir | [`danmark-personnummer-elixir`](danmark-personnummer-elixir/) | [README](danmark-personnummer-elixir/README.md) | [spec](danmark-personnummer-elixir/spec/index.md) |
-| Go | [`danmark-personnummer-go`](danmark-personnummer-go/) | [README](danmark-personnummer-go/README.md) | [spec](danmark-personnummer-go/spec/index.md) |
-| Java | [`danmark-personnummer-java`](danmark-personnummer-java/) | [README](danmark-personnummer-java/README.md) | [spec](danmark-personnummer-java/spec/index.md) |
-| JavaScript | [`danmark-personnummer-javascript`](danmark-personnummer-javascript/) | [README](danmark-personnummer-javascript/README.md) | [spec](danmark-personnummer-javascript/spec/index.md) |
-| Kotlin | [`danmark-personnummer-kotlin`](danmark-personnummer-kotlin/) | [README](danmark-personnummer-kotlin/README.md) | [spec](danmark-personnummer-kotlin/spec/index.md) |
-| PHP | [`danmark-personnummer-php`](danmark-personnummer-php/) | [README](danmark-personnummer-php/README.md) | [spec](danmark-personnummer-php/spec/index.md) |
-| Python | [`danmark-personnummer-python`](danmark-personnummer-python/) | [README](danmark-personnummer-python/README.md) | [spec](danmark-personnummer-python/spec/index.md) |
-| Ruby | [`danmark-personnummer-ruby`](danmark-personnummer-ruby/) | [README](danmark-personnummer-ruby/README.md) | [spec](danmark-personnummer-ruby/spec/index.md) |
-| Rust | [`danmark-personnummer-rust`](danmark-personnummer-rust/) | [README](danmark-personnummer-rust/README.md) | [spec](danmark-personnummer-rust/spec/index.md) |
-| Swift | [`danmark-personnummer-swift`](danmark-personnummer-swift/) | [README](danmark-personnummer-swift/README.md) | [spec](danmark-personnummer-swift/spec/index.md) |
-| TypeScript | [`danmark-personnummer-typescript`](danmark-personnummer-typescript/) | [README](danmark-personnummer-typescript/README.md) | [spec](danmark-personnummer-typescript/spec/index.md) |
-| Zig | [`danmark-personnummer-zig`](danmark-personnummer-zig/) | [README](danmark-personnummer-zig/README.md) | [spec](danmark-personnummer-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/danmark-personnummer`](https://github.com/publicprojects-io/danmark-personnummer),
+administered by the `publicprojects-io/danmark-personnummer-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
