@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-danmark-personnummer = "0.1.0"
+danmark-personnummer = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

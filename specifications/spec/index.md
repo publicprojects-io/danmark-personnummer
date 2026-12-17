@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Number (CPR) (Denmark)"
 identifier: danmark-personnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Number (CPR) — Personnummer (CPR-nummer) |
 | Country | Denmark (Danmark), ISO 3166 code `DK` |
 | Slug | `danmark-personnummer` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`danmark-personnummer`](https://github.com/publicprojects-io/danmark-personnummer/tree/main/implementations/rust) (Rust) |
 

@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(danmark_personnummer
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Personal Identification Number (CPR) of Denmark"
   HOMEPAGE_URL "https://github.com/publicprojects-io/danmark-personnummer/tree/main/implementations/cpp"
   LANGUAGES CXX)

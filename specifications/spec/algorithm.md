@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Number (CPR) (Denmark)"
 identifier: danmark-personnummer
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -180,5 +180,5 @@ function is_calendar_date(year, month, day):
 
 ## Source
 
-The reference implementation is section `danmark-personnummer` of `generator/defs/danmark-personnummer/defs/rust.rs` in the Rust
+The reference implementation is section `danmark-personnummer` of `danmark-personnummer/defs/rust.rs` in the Rust
 generator, emitted as the crate [`danmark-personnummer`](https://github.com/publicprojects-io/danmark-personnummer/tree/main/implementations/rust).
